@@ -1,0 +1,338 @@
+/* ShieldScan — Badge & Overlay Styles */
+
+/* ── Base badge ── */
+.ss-badge {
+  position: absolute;
+  z-index: 2147483647;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px 4px 6px;
+  border-radius: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  pointer-events: all;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.15s ease;
+  white-space: nowrap;
+  user-select: none;
+  text-decoration: none !important;
+}
+
+.ss-badge:hover {
+  opacity: 0.92;
+}
+
+/* Colors by severity */
+.ss-badge-danger {
+  background: #dc2626;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.ss-badge-warning {
+  background: #d97706;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.ss-badge-info {
+  background: #2563eb;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ── Dot indicator ── */
+.ss-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.ss-badge-danger .ss-dot {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.ss-badge-warning .ss-dot {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.ss-badge-info .ss-dot {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* ── Image wrapper (for positioning the badge absolutely) ── */
+.ss-img-wrapper {
+  position: relative !important;
+  display: inline-block !important;
+}
+
+/* Badge pinned to top-left of image */
+.ss-img-badge {
+  top: 6px;
+  left: 6px;
+}
+
+/* ── Text block badge ── */
+.ss-text-badge {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px !important;
+  border-radius: 6px;
+  margin: 0 0 6px 0 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  cursor: pointer;
+  user-select: none;
+  width: fit-content;
+}
+
+/* ── Tooltip panel ── */
+.ss-tooltip {
+  position: fixed;
+  z-index: 2147483647;
+  background: #1e1e2e;
+  color: #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  width: 260px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  pointer-events: all;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ss-tooltip-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.ss-tooltip-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.ss-tooltip-close {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0;
+}
+
+.ss-tooltip-score-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.ss-tooltip-score {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.ss-score-danger {
+  color: #f87171;
+}
+
+.ss-score-warning {
+  color: #fbbf24;
+}
+
+.ss-score-info {
+  color: #60a5fa;
+}
+
+.ss-score-safe {
+  color: #4ade80;
+}
+
+.ss-bar-track {
+  height: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.ss-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.ss-bar-danger {
+  background: #f87171;
+}
+
+.ss-bar-warning {
+  background: #fbbf24;
+}
+
+.ss-bar-info {
+  background: #60a5fa;
+}
+
+.ss-bar-safe {
+  background: #4ade80;
+}
+
+.ss-signals-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #64748b;
+  margin-bottom: 5px;
+}
+
+.ss-signal-tag {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  margin: 2px 2px 0 0;
+  background: rgba(255, 255, 255, 0.07);
+  color: #94a3b8;
+}
+
+.ss-tooltip-footer {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 10px;
+  color: #475569;
+}
+
+/* ── Scanning pulse animation ── */
+@keyframes ss-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.ss-scanning {
+  animation: ss-pulse 1.2s ease-in-out infinite;
+}
+
+/* ── Page-level summary bar ── */
+#ss-summary-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2147483646;
+  background: #1e1e2e;
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+#ss-summary-bar.ss-visible {
+  transform: translateY(0);
+}
+
+#ss-summary-bar .ss-bar-logo {
+  font-weight: 700;
+  color: #818cf8;
+  font-size: 13px;
+  margin-right: 4px;
+}
+
+#ss-summary-bar .ss-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#ss-summary-bar .ss-bar-count {
+  font-weight: 600;
+}
+
+#ss-summary-bar .ss-bar-close {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  line-height: 1;
+}
+
+.ss-bar-sep {
+  color: rgba(255, 255, 255, 0.1);
+}
+
+/* ── Phishing warning overlay ── */
+#ss-phish-warn {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ── Link badge (inline) ── */
+.ss-link-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  margin-left: 3px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+/* ── Extra confidence bar colors ── */
+.ss-bar-safe {
+  background: #4ade80;
+}
+
+/* ── History pill ── */
+.ss-hist-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 600;
+}
